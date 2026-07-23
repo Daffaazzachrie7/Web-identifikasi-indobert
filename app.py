@@ -20,18 +20,7 @@ st.set_page_config(
 )
 
 
-hide_st_style = """
-            <style>
-            #MainMenu {visibility: hidden;}
-            
-            footer {visibility: hidden;}
-            
-            [data-testid="stToolbar"] {visibility: hidden !important;}
-            
-            [data-testid="collapsedControl"] {visibility: visible !important;}
-            </style>
-            """
-st.markdown(hide_st_style, unsafe_allow_html=True)
+
 
 if "riwayat" not in st.session_state:
     st.session_state.riwayat = pd.DataFrame(columns=["NO", "Judul Jurnal", "Topik Jurnal", "Confidence"])
