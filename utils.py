@@ -26,7 +26,7 @@ TECH_KEYWORDS = [
 @st.cache_resource
 def load_model():
     """Load tokenizer & model IndoBERT (di-cache supaya tidak reload tiap interaksi)."""
-    model_path = "AKiyama7/ModelProjectIndobert"
+    model_path = "daffaazzachrie7/ModelProjectIndobert"
     tokenizer = AutoTokenizer.from_pretrained(model_path)
     model = AutoModelForSequenceClassification.from_pretrained(model_path)
     return tokenizer, model
