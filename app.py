@@ -63,8 +63,7 @@ with st.sidebar:
         }
         </style>
         <div class="sidebar-logo">
-            <div class="sidebar-logo-icon">📄</div>
-            <div class="sidebar-logo-text">JurnalAI</div>
+            <div class="sidebar-logo-text">Dashboard</div>
         </div>
         """,
         unsafe_allow_html=True
