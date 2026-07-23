@@ -11,7 +11,7 @@ from utils import (
 )
 
 
-#  KONFIGURASI HALAMAN
+
 
 st.set_page_config(
     page_title="Sistem Klasifikasi Jurnal",
@@ -19,6 +19,15 @@ st.set_page_config(
     layout="centered"
 )
 
+hide_st_style = """
+            <style>
+            #MainMenu {visibility: hidden;}
+            footer {visibility: hidden;}
+            header {visibility: hidden;}
+            [data-testid="stToolbar"] {visibility: hidden;}
+            </style>
+            """
+st.markdown(hide_st_style, unsafe_allow_html=True)
 if "riwayat" not in st.session_state:
     st.session_state.riwayat = pd.DataFrame(columns=["NO", "Judul Jurnal", "Topik Jurnal", "Confidence"])
 
