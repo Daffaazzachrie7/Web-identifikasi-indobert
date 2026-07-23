@@ -20,7 +20,7 @@ st.set_page_config(
 )
 
 
-hide_st_style = 
+hide_st_style = """
             <style>
             #MainMenu {visibility: hidden;}
             
@@ -30,6 +30,7 @@ hide_st_style =
             
             [data-testid="collapsedControl"] {visibility: visible !important;}
             </style>
+            """
 st.markdown(hide_st_style, unsafe_allow_html=True)
 
 if "riwayat" not in st.session_state:
