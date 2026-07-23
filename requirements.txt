@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+huggingface_hub
+streamlit-option-menu
+pandas
+pypdf
