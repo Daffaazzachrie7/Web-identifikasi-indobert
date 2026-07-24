@@ -23,8 +23,8 @@ st.set_page_config(
 
 
 if "riwayat" not in st.session_state:
-    st.session_state.riwayat = pd.DataFrame(columns=["NO", "Judul Jurnal", "Topik Jurnal", "Confidence"])
-
+    st.session_state.riwayat = pd.DataFrame(columns=["NO", "Nama file", "Topik Jurnal", "Confidence"])
+    
 if "menu" not in st.session_state:
     st.session_state.menu = "Home"
 
