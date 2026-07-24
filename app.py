@@ -160,7 +160,7 @@ if st.session_state.menu == "Home":
 
                         data_baru = pd.DataFrame({
                             "NO": [no_baru],
-                            "Judul Jurnal": [uploaded_file.name],
+                            "Nama file": [uploaded_file.name],
                             "Topik Jurnal": [topik_tertinggi],
                             "Confidence": [conf_tertinggi]
                         })
