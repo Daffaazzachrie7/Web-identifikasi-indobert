@@ -15,7 +15,6 @@ from utils import (
 
 st.set_page_config(
     page_title="Sistem Klasifikasi Jurnal",
-    page_icon="📄",
     layout="centered"
 )
 
