@@ -11,14 +11,10 @@ from utils import (
 )
 
 
-
-
 st.set_page_config(
     page_title="Sistem Klasifikasi Jurnal",
     layout="centered"
 )
-
-
 
 
 if "riwayat" not in st.session_state:
@@ -30,7 +26,6 @@ if "menu" not in st.session_state:
 tokenizer, model = load_model()
 
 
-#  SIDEBAR (gaya seperti contoh: dark, ikon + label, item aktif ter-highlight)
 
 with st.sidebar:
     st.markdown(
