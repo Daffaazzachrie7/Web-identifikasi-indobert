@@ -5,4 +5,3 @@ huggingface_hub
 streamlit-option-menu
 pandas
 pypdf
-starlette
